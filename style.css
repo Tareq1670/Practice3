@@ -137,7 +137,7 @@ header a i:hover{
 }
 
 
-@media(max-width:3600px){
+@media(max-width:360px){
   .logo{
     font-size: 25px;
   }
