@@ -135,3 +135,40 @@ header a i:hover{
     font-size: 14px;
   }
 }
+
+
+@media(max-width:3600px){
+  .logo{
+    font-size: 25px;
+  }
+  .search{
+    width: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .left input{
+    width: 75%;
+  }
+  .right{
+    gap: 8px;
+  }
+
+  .foter{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100px;
+    height: 20px;
+    font-size: 8px;
+    padding: 2px;
+
+  }
+  header{
+    gap: 2px;
+  }
+  header a{
+    padding: 2px;
+    font-size: 14px;
+  }
+}
